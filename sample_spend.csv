@@ -1,0 +1,20 @@
+date,supplier,description,amount_eur,category
+01/2026,SKF Germany,Bearing order Q1,12400,raw_materials
+01/2026,Würth,MRO tools and fasteners,1840,mro
+01/2026,custom_casting_gmbh,Gear shaft batch x10,21500,raw_materials
+02/2026,Festo,Pneumatic cylinders x4,8200,raw_materials
+02/2026,Würth,MRO fasteners,2100,mro
+02/2026,DHL,Freight incoming,780,logistics
+02/2026,Taiwan Bearing Co,Thin section bearing order,9800,raw_materials
+02/2026,Office supplies GmbH,Printer paper and stationery,340,office
+03/2026,Parker Hannifin,Seal kits quarterly,7600,raw_materials
+03/2026,Gates Distribution,Timing belts batch,5500,raw_materials
+03/2026,Würth,Power tools purchase,2900,mro
+03/2026,random_supplier_1,Bolts M8 urgent order,1200,raw_materials
+03/2026,Amazon Business,Workshop supplies misc,890,mro
+03/2026,DHL,Freight incoming,640,logistics
+03/2026,custom_casting_gmbh,Shaft batch emergency order,24000,raw_materials
+04/2026,SKF Germany,Bearing order Q2,13800,raw_materials
+04/2026,ebay_business,Bearing 6205 unknown brand x20,180,raw_materials
+04/2026,Festo,Pneumatic spares,3100,raw_materials
+04/2026,Würth,MRO consumables,1650,mro

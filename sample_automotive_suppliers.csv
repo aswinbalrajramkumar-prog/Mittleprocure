@@ -1,0 +1,9 @@
+supplier_name,supplier_country,part_material,annual_spend_eur,single_source,lead_time_weeks,contract
+SKF Germany,Germany,Bearings all types,48000,no,6,yes
+custom_casting_gmbh,Germany,Precision gear shafts,85000,yes,14,no
+Gates Distribution,Netherlands,Timing belts and pulleys,22000,no,10,no
+Parker Hannifin,Germany,Hydraulic seals and fittings,31000,no,12,yes
+Shenzhen FastParts,China,Generic fasteners M3-M20,9500,no,18,no
+Festo,Germany,Pneumatic components,67000,no,16,yes
+Würth,Germany,MRO fasteners and tools,28000,no,2,no
+Taiwan Bearing Co,Taiwan,Specialty bearings thin section,41000,yes,20,no

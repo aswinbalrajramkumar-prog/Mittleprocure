@@ -1,0 +1,9 @@
+part_number,description,current_stock,avg_weekly_usage,lead_time_weeks,reorder_point,supplier
+TEX-101,Cotton poplin 145g/m2 white,240,80,10,900,Albini Group Italy
+TEX-102,Polyester interlock 180g/m2 navy,60,35,12,460,Nan Ya Taiwan
+TEX-103,Viscose jersey 160g/m2 black,30,40,14,600,Riviera Portugal
+TEX-201,Cotton thread 50/2 white 5000m,18,6,4,26,Amann Group
+TEX-202,Elastic band 30mm white 100m rolls,9,3,6,20,Gütermann
+TEX-301,Interfacing woven medium 90cm,45,18,8,160,Freudenberg Performance
+TEX-401,Dye reactive red 195 1kg,3,1,10,12,DyStar Germany
+TEX-501,Kraft paper roll packaging,12,4,3,14,Papier_Mettler

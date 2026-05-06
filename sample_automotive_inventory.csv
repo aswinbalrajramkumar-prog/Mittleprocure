@@ -1,0 +1,11 @@
+part_number,description,current_stock,avg_weekly_usage,lead_time_weeks,reorder_point,supplier
+AUT-1041,Deep groove ball bearing 6205-2RS,45,12,6,80,SKF Germany
+AUT-1042,Shaft seal 35x52x7 NBR,12,8,8,70,Simrit Freudenberg
+AUT-1103,Hex bolt M10x40 DIN 933 8.8,320,95,2,220,Würth
+AUT-2201,Precision gear shaft 18CrNiMo7-6,3,1,14,16,custom_casting_gmbh
+AUT-2202,Timing belt HTD 5M-600,18,4,10,50,Gates Distribution
+AUT-3001,Hydraulic seal kit 50mm,7,3,12,40,Parker Hannifin
+AUT-3041,O-ring 50x3 FKM 75Shore,88,22,3,75,Dichtomatik
+AUT-4401,Lubricating grease NLGI 2 400g,14,5,2,12,Fuchs Petrolub
+AUT-4511,Aluminium profile 40x40 1m,6,2,4,10,item_industrietechnik
+AUT-5001,Pneumatic cylinder DSN 32-100,2,1,16,18,Festo
